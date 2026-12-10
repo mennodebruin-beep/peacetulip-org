@@ -24,8 +24,8 @@ document.addEventListener("DOMContentLoaded", function () {
     { code: "nl", label: "Nederlands", map: "" },
     { code: "en", label: "English", map: "en" },
     { code: "de", label: "Deutsch", map: "de" }
-    // { code: "fr", label: "Français", map: "fr" },
-    // { code: "es", label: "Español", map: "es" }
+    { code: "fr", label: "Français", map: "fr" },
+    { code: "es", label: "Español", map: "es" }
   ];
 
   // Bepaal huidige taal en bestandsnaam op basis van het pad
