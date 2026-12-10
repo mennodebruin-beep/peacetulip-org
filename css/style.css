@@ -326,4 +326,25 @@ table {
     max-width: 100%;
     padding: 16px;
   }
+/* Dropdown taalkiezer in menu en zijbalk */
+.taal-kiezer {
+  padding: 10px 16px;
 }
+
+.taal-kiezer select {
+  width: 100%;
+  max-width: 160px;
+  padding: 6px 10px;
+  font-family: inherit;
+  font-size: 14px;
+  color: inherit;
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.taal-kiezer select:focus {
+  outline: none;
+  border-color: #666666;
+}}
