@@ -23,7 +23,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const talen = [
     { code: "nl", label: "Nederlands", map: "" },
     { code: "en", label: "English", map: "en" },
-    { code: "de", label: "Deutsch", map: "de" }
+    { code: "de", label: "Deutsch", map: "de" },
     { code: "fr", label: "Français", map: "fr" },
     { code: "es", label: "Español", map: "es" }
   ];
