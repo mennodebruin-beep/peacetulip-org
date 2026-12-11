@@ -10,7 +10,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const paginaKoppeling = [
     { nl: "index.html", en: "index.html" },
     { nl: "over.html", en: "about-peacetulip.html" },
-    { nl: "missie.html", en: "mission-vision.html" },
+    { nl: "missie.html", en: "mission.html" },
     { nl: "kernwaarden.html", en: "core-values.html" },
     { nl: "universeel-recht.html", en: "universal-legal-code.html" },
     { nl: "inzichten.html", en: "insights.html" },
