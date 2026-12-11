@@ -12,7 +12,7 @@ document.addEventListener("DOMContentLoaded", function () {
     { nl: "over.html", en: "about.html" },
     { nl: "missie.html", en: "mission.html" },
     { nl: "kernwaarden.html", en: "vales.html" },
-    { nl: "universeel-recht.html", en: "universal-legal-code.html" },
+    { nl: "universeel-recht.html", en: "code.html" },
     { nl: "inzichten.html", en: "insights.html" },
     { nl: "praktijkvoorbeelden.html", en: "practices.html" },
     { nl: "reflecties.html", en: "reflections.html" },
