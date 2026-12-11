@@ -9,7 +9,7 @@ document.addEventListener("DOMContentLoaded", function () {
   // Koppeling tussen Nederlandse en Engelse/Duitse/Franse/Spaanse bestandsnamen
   const paginaKoppeling = [
     { nl: "index.html", en: "index.html" },
-    { nl: "over-peacetulip.html", en: "about-peacetulip.html" },
+    { nl: "over.html", en: "about-peacetulip.html" },
     { nl: "missie-visie.html", en: "mission-vision.html" },
     { nl: "kernwaarden.html", en: "core-values.html" },
     { nl: "universeel-recht.html", en: "universal-legal-code.html" },
