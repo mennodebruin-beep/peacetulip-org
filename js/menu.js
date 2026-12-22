@@ -6,7 +6,7 @@ function toggleMenu() {
 }
 
 document.addEventListener("DOMContentLoaded", function () {
-  // Koppeling tussen Nederlandse en Engelse/Duitse/Franse/Spaanse bestandsnamen
+  // Koppeling tussen Nederlandse en Engelse bestandsnamen
   const paginaKoppeling = [
     { nl: "index.html", en: "index.html" },
     { nl: "over.html", en: "about.html" },
@@ -16,14 +16,19 @@ document.addEventListener("DOMContentLoaded", function () {
     { nl: "inzichten.html", en: "insights.html" },
     { nl: "praktijk.html", en: "practices.html" },
     { nl: "reflecties.html", en: "reflecties.html" },
-    { nl: "contact.html", en: "contact.html" }
+    { nl: "contact.html", en: "contact.html" },
+    { nl: "essay-economie.html", en: "essay-economie.html" },
+    { nl: "essay-cultuur.html", en: "essay-cultuur.html" },
+    { nl: "essay-harmonie.html", en: "essay-harmonie.html" },
+    { nl: "essay-geluk.html", en: "essay-geluk.html" },
+    { nl: "essay-onderwijs.html", en: "essay-onderwijs.html" },
+    { nl: "essay-ecologie.html", en: "essay-ecologie.html" }
   ];
 
-  // Beschikbare talen (voeg straks 'fr' en 'es' hier eenvoudig toe)
+  // Beschikbare talen
   const talen = [
     { code: "nl", label: "Nederlands", map: "" },
-    { code: "en", label: "English", map: "en" },
-  
+    { code: "en", label: "English", map: "en" }
   ];
 
   // Bepaal huidige taal en bestandsnaam op basis van het pad
@@ -34,7 +39,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const huidigeTaal = isSubmap ? mogelijkeMap : "nl";
   const naarRoot = isSubmap ? "../" : "";
 
-  // Zoek de bijbehorende bestandsnamen voor NL en de andere talen
+  // Zoek de bijbehorende bestandsnamen voor NL en EN
   const match = paginaKoppeling.find(
     (p) => (huidigeTaal === "nl" ? p.nl === bestandsnaam : p.en === bestandsnaam)
   ) || { nl: "index.html", en: "index.html" };
@@ -45,7 +50,7 @@ document.addEventListener("DOMContentLoaded", function () {
     wrapper.className = "taal-kiezer";
 
     const select = document.createElement("select");
-    select.setAttribute("aria-label", "Kies taal / Choose language / Sprache wählen");
+    select.setAttribute("aria-label", "Kies taal / Choose language");
 
     talen.forEach((taal) => {
       const option = document.createElement("option");
