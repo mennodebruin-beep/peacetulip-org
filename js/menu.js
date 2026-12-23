@@ -15,6 +15,7 @@ document.addEventListener("DOMContentLoaded", function () {
     { nl: "universeel-recht.html", en: "universeel-recht.html" },
     { nl: "inzichten.html", en: "inzichten.html" },
     { nl: "praktijk.html", en: "praktijk.html" },
+    { nl: "rechtscode.html", en: "rechtscode.html" },
     { nl: "reflecties.html", en: "reflecties.html" },
     { nl: "contact.html", en: "contact.html" },
     { nl: "essay-economie.html", en: "essay-economie.html" },
