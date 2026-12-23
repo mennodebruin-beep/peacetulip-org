@@ -7,14 +7,14 @@ function toggleMenu() {
 
 document.addEventListener("DOMContentLoaded", function () {
   // Koppeling tussen Nederlandse en Engelse bestandsnamen
-  const paginaKoppeling = [
+   const paginaKoppeling = [
     { nl: "index.html", en: "index.html" },
-    { nl: "over.html", en: "about.html" },
-    { nl: "missie.html", en: "mission.html" },
-    { nl: "kernwaarden.html", en: "values.html" },
-    { nl: "universeel-recht.html", en: "code.html" },
-    { nl: "inzichten.html", en: "insights.html" },
-    { nl: "praktijk.html", en: "practices.html" },
+    { nl: "over.html", en: "over.html" },
+    { nl: "missie.html", en: "missie.html" },
+    { nl: "kernwaarden.html", en: "kernwaarden.html" },
+    { nl: "universeel-recht.html", en: "universeel-recht.html" },
+    { nl: "inzichten.html", en: "inzichten.html" },
+    { nl: "praktijk.html", en: "praktijk.html" },
     { nl: "reflecties.html", en: "reflecties.html" },
     { nl: "contact.html", en: "contact.html" },
     { nl: "essay-economie.html", en: "essay-economie.html" },
