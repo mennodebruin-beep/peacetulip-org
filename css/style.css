@@ -292,6 +292,22 @@ table {
   .menu-icon {
     display: block;
   }
+/* Mobiele telefoons en smalle tablets */
+@media (max-width: 768px) {
+  /* Vaste zijbalk verbergen, hamburgermenu tonen */
+  .sidebar {
+    display: none !important;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  #main {
+    margin-left: 0 !important;
+  }
+
+  /* Laat eventuele overige regels die hier al stonden gewoon staan */
 
   /* Hoofdinhoud over de volledige breedte */
   #main {
