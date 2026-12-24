@@ -25,12 +25,15 @@ document.addEventListener("DOMContentLoaded", function () {
     { nl: "essay-onderwijs.html", en: "essay-onderwijs.html" },
     { nl: "essay-ecologie.html", en: "essay-ecologie.html" }
   ];
+// Beschikbare talen
+const talen = [
+  { code: "nl", label: "Nederlands", map: "" },
+  { code: "en", label: "English", map: "en" },
+  { code: "de", label: "Deutsch", map: "de" },
+  { code: "fr", label: "Français", map: "fr" },
+  { code: "es", label: "Español", map: "es" }
+];
 
-  // Beschikbare talen
-  const talen = [
-    { code: "nl", label: "Nederlands", map: "" },
-    { code: "en", label: "English", map: "en" }
-  ];
 
   // Bepaal huidige taal en bestandsnaam op basis van het pad
   const padDelen = window.location.pathname.split("/").filter(Boolean);
