@@ -7,24 +7,24 @@ function toggleMenu() {
 
 document.addEventListener("DOMContentLoaded", function () {
   // Koppeling tussen Nederlandse en Engelse bestandsnamen
-   const paginaKoppeling = [
-    { nl: "index.html", en: "index.html" },
-    { nl: "over.html", en: "over.html" },
-    { nl: "missie.html", en: "missie.html" },
-    { nl: "kernwaarden.html", en: "kernwaarden.html" },
-    { nl: "universeel-recht.html", en: "universeel-recht.html" },
-    { nl: "inzichten.html", en: "inzichten.html" },
-    { nl: "praktijk.html", en: "praktijk.html" },
-    { nl: "rechtscode.html", en: "rechtscode.html" },
-    { nl: "reflecties.html", en: "reflecties.html" },
-    { nl: "contact.html", en: "contact.html" },
-    { nl: "essay-economie.html", en: "essay-economie.html" },
-    { nl: "essay-cultuur.html", en: "essay-cultuur.html" },
-    { nl: "essay-harmonie.html", en: "essay-harmonie.html" },
-    { nl: "essay-geluk.html", en: "essay-geluk.html" },
-    { nl: "essay-onderwijs.html", en: "essay-onderwijs.html" },
-    { nl: "essay-ecologie.html", en: "essay-ecologie.html" }
+    const paginaKoppeling = [
+    { nl: "index.html", en: "index.html", fr: "index.html", es: "index.html", de: "index.html" },
+    { nl: "over.html", en: "over.html", fr: "over.html", es: "over.html", de: "over.html" },
+    { nl: "missie.html", en: "missie.html", fr: "missie.html", es: "missie.html", de: "missie.html" },
+    { nl: "kernwaarden.html", en: "kernwaarden.html", fr: "kernwaarden.html", es: "kernwaarden.html", de: "waarden.html" },
+    { nl: "rechtscode.html", en: "rechtscode.html", fr: "rechtscode.html", es: "rechtscode.html", de: "rechtscode.html" },
+    { nl: "inzichten.html", en: "inzichten.html", fr: "inzichten.html", es: "inzichten.html", de: "inzichten.html" },
+    { nl: "praktijk.html", en: "praktijk.html", fr: "praktijk.html", es: "praktijk.html", de: "praktijk.html" },
+    { nl: "reflecties.html", en: "reflecties.html", fr: "reflecties.html", es: "reflecties.html", de: "reflecties.html" },
+    { nl: "contact.html", en: "contact.html", fr: "contact.html", es: "contact.html", de: "contact.html" },
+    { nl: "essay-economie.html", en: "essay-economie.html", fr: "essay-economie.html", es: "essay-economie.html", de: "essay-economie.html" },
+    { nl: "essay-cultuur.html", en: "essay-cultuur.html", fr: "essay-cultuur.html", es: "essay-cultuur.html", de: "essay-cultuur.html" },
+    { nl: "essay-harmonie.html", en: "essay-harmonie.html", fr: "essay-harmonie.html", es: "essay-harmonie.html", de: "essay-harmonie.html" },
+    { nl: "essay-geluk.html", en: "essay-geluk.html", fr: "essay-geluk.html", es: "essay-geluk.html", de: "essay-geluk.html" },
+    { nl: "essay-educatie.html", en: "essay-educatie.html", fr: "essay-educatie.html", es: "essay-educatie.html", de: "essay-educatie.html" },
+    { nl: "essay-ecologie.html", en: "essay-ecologie.html", fr: "essay-ecologie.html", es: "essay-ecologie.html", de: "essay-ecologie.html" }
   ];
+
 // Beschikbare talen
 const talen = [
   { code: "nl", label: "Nederlands", map: "" },
